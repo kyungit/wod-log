@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "WOD Log",
+    "slug": "wod-log",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow photo access to attach WOD board images.",
+          "cameraPermission": "Allow camera access to capture WOD board images."
+        }
+      ],
+      "expo-asset"
+    ]
+  }
+}
