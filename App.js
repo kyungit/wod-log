@@ -8,6 +8,7 @@ import {
   Animated,
   Image,
   KeyboardAvoidingView,
+  Linking,
   Modal,
   PanResponder,
   Platform,
@@ -22,6 +23,7 @@ import {
 const WOD_KEY = "wod-log:daily-records";
 const RM_KEY = "wod-log:one-rm-records";
 const EXERCISE_KEY = "wod-log:one-rm-exercises";
+const PRIVACY_POLICY_URL = "https://kyungit.github.io/wod-log/privacy-policy.html";
 const SORT_ROW_HEIGHT = 44;
 const DATE_PICKER_LEVEL_COLORS = {
   selected: "#111827",
@@ -593,6 +595,9 @@ function OneRmScreen({ exercises, onAddExercise, onDeleteExercise, onOpenHistory
           );
         })}
       </View>
+      <Pressable style={styles.privacyLink} onPress={() => Linking.openURL(PRIVACY_POLICY_URL)}>
+        <Text style={styles.privacyLinkText}>개인정보처리방침</Text>
+      </Pressable>
     </ScrollView>
   );
 }
@@ -1578,6 +1583,17 @@ const styles = StyleSheet.create({
   rmContent: {
     paddingTop: 18,
     paddingBottom: 28
+  },
+  privacyLink: {
+    alignSelf: "center",
+    marginTop: 24,
+    paddingHorizontal: 12,
+    paddingVertical: 10
+  },
+  privacyLinkText: {
+    color: "#6b7280",
+    fontSize: 12,
+    textDecorationLine: "underline"
   },
   pageHeader: {
     alignItems: "center",
